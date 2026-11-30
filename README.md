@@ -192,7 +192,7 @@ Feedstock Maintainers
 =====================
 
 * [@aviruthen](https://github.com/aviruthen/)
-* [@jameslamb](https://github.com/jameslamb/)
 * [@mollyheamazon](https://github.com/mollyheamazon/)
+* [@papriwal](https://github.com/papriwal/)
 * [@raybellwaves](https://github.com/raybellwaves/)
 
